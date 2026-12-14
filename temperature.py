@@ -18,7 +18,7 @@ def get_weather(api_key, city):
 
 def main():
     # API key OpenWeatherMap
-    api_key = "80a4647a430c87e96505bcb73aeb6342"
+    api_key = "80a4647a430c87e96505bcb73aeb6342
 
     # Cities to consult
     cities = ["New York", "Madrid", "Paris"]
