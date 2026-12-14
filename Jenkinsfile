@@ -30,6 +30,7 @@ pipeline {
    post {
         always {
             echo 'Pipeline completed.'
+            sh 'docker rm apasoft/temperatures'
         }
         success {
             echo 'Pipeline executed successfully.'
